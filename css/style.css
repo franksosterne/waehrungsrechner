@@ -1,0 +1,108 @@
+table {
+    border-collapse: collapse;
+}
+
+/* Tabellenkopf */
+th {
+    background-color: #f3aeea;
+}
+
+/* Farbklassen (JETZT korrekt für tr) */
+tr.rot {
+    background-color: #ffa2a2;
+}
+
+tr.gelb {
+    background-color: #ffda83;
+}
+
+tr.blau {
+    background-color: #9299ff;
+}
+
+td {
+    text-align: center;
+    width: 100px;
+}
+
+table,
+th,
+td {
+    border-width: 1px;
+    border-style: solid;
+}
+
+h2 {
+    color: #04AA6D;
+    font-size: 30px;
+}
+
+p {
+    font-size: 17px;
+}
+
+body {
+    background-color: lightgrey;
+}
+
+label {
+    font-size: 17px;
+}
+
+/* Inputs */
+input[type=text],
+input[type=number] {
+    border: 1.5px solid #f1b0b0;
+    border-radius: 4px;
+    padding: 6px 20px;
+}
+
+/* Dropdown */
+select {
+    border: 1.5px solid #f1b0b0;
+    border-radius: 4px;
+    padding: 6px 20px;
+    font-size: 15px;
+    background-color: white;
+    cursor: pointer;
+}
+
+select:hover {
+    border-color: #04AA6D;
+}
+
+select:focus {
+    outline: none;
+    border-color: #04AA6D;
+    box-shadow: 0 0 5px rgba(4, 170, 109, 0.3);
+}
+
+/* Buttons */
+input[type=submit] {
+    background-color: #04AA6D;
+    border: 1.5px solid #04AA6D;
+    border-radius: 4px;
+    color: white;
+    padding: 6px 20px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background-color: #038f5e;
+}
+
+/* Hover */
+tr:hover {
+    color: white;
+    background-color: #62b898;
+}
+
+td:hover {
+    color: white;
+    background-color: #006e46;
+}
+
+/* Grau nur für Zeilen OHNE Farbe */
+table tbody tr:nth-child(odd):not(.gelb):not(.blau):not(.rot) {
+    background-color: rgb(232, 226, 226);
+}
